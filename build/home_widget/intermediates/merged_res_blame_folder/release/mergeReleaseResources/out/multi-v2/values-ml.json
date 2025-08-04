@@ -1,0 +1,82 @@
+{
+    "logs": [
+        {
+            "outputFile": "es.antonborri.home_widget-mergeReleaseResources-36:/values-ml/values-ml.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\5b3b06f28129efa86efcf80a21bf3bce\\transformed\\jetified-glance-appwidget-1.2.0-alpha01\\res\\values-ml\\values-ml.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,259,371",
+                        "endColumns": "203,111,117",
+                        "endOffsets": "254,366,484"
+                    },
+                    "to": {
+                        "startLines": "9,10,11",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "792,996,1108",
+                        "endColumns": "203,111,117",
+                        "endOffsets": "991,1103,1221"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\0e45cb8722da27f86335e8bdce8b0532\\transformed\\core-1.13.1\\res\\values-ml\\values-ml.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,157,260,362,466,569,670,792",
+                        "endColumns": "101,102,101,103,102,100,121,100",
+                        "endOffsets": "152,255,357,461,564,665,787,888"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,12",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,157,260,362,466,569,670,1226",
+                        "endColumns": "101,102,101,103,102,100,121,100",
+                        "endOffsets": "152,255,357,461,564,665,787,1322"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "es.antonborri.home_widget-release-38:/values-ml/values-ml.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\5b3b06f28129efa86efcf80a21bf3bce\\transformed\\jetified-glance-appwidget-1.2.0-alpha01\\res\\values-ml\\values-ml.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,259,371",
+                        "endColumns": "203,111,117",
+                        "endOffsets": "254,366,484"
+                    },
+                    "to": {
+                        "startLines": "9,10,11",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "792,996,1108",
+                        "endColumns": "203,111,117",
+                        "endOffsets": "991,1103,1221"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\0e45cb8722da27f86335e8bdce8b0532\\transformed\\core-1.13.1\\res\\values-ml\\values-ml.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,157,260,362,466,569,670,792",
+                        "endColumns": "101,102,101,103,102,100,121,100",
+                        "endOffsets": "152,255,357,461,564,665,787,888"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,12",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,157,260,362,466,569,670,1226",
+                        "endColumns": "101,102,101,103,102,100,121,100",
+                        "endOffsets": "152,255,357,461,564,665,787,1322"
+                    }
+                }
+            ]
+        }
+    ]
+}

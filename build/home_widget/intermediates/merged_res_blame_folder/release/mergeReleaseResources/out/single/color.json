@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_white_disabled_material_anim.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_white_disabled_material_anim.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_default_check_box.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_default_check_box.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_switch_off_key_shadow.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_switch_off_key_shadow.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_default_switch_track.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_default_switch_track.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_switch_off_ambient_shadow.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_switch_off_ambient_shadow.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_default_switch_thumb.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_default_switch_thumb.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_switch_on_key_shadow.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_switch_on_key_shadow.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_default_radio_button.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_default_radio_button.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/color/glance_switch_on_ambient_shadow.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/color/glance_switch_on_ambient_shadow.xml"
+    }
+]

@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "dev.fluttercommunity.workmanager-release-31:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\17f1e75307d76760de44d83441dcb3ca\\transformed\\work-runtime-2.9.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "dev.fluttercommunity.workmanager-mergeReleaseResources-29:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bhupi\\.gradle\\caches\\8.13\\transforms\\17f1e75307d76760de44d83441dcb3ca\\transformed\\work-runtime-2.9.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

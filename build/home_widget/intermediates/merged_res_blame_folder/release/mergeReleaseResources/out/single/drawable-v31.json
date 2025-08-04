@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "es.antonborri.home_widget-release-38:/drawable-v31/glance_loading_layout_background.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/drawable-v31/glance_loading_layout_background.xml"
+    },
+    {
+        "merged": "es.antonborri.home_widget-release-38:/drawable-v31/glance_error_layout_background.xml",
+        "source": "es.antonborri.home_widget-jetified-glance-appwidget-1.2.0-alpha01-13:/drawable-v31/glance_error_layout_background.xml"
+    }
+]

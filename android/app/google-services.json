@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "450382123347",
+    "project_id": "weatherapp-aa1a9",
+    "storage_bucket": "weatherapp-aa1a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450382123347:android:984d7f38610261d0e991a6",
+        "android_client_info": {
+          "package_name": "com.bhupin.skysense"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApLVNBmV67JjPbI_C_mMMDnJUG__tE8Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450382123347:android:369e50d2d57d5f10e991a6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_weather"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApLVNBmV67JjPbI_C_mMMDnJUG__tE8Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450382123347:android:c91bd836af7e2526e991a6",
+        "android_client_info": {
+          "package_name": "com.souvikbiswas.flutterfire_samples"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApLVNBmV67JjPbI_C_mMMDnJUG__tE8Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450382123347:android:20ed8b14908a456ee991a6",
+        "android_client_info": {
+          "package_name": "come.bhupin.skysense"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApLVNBmV67JjPbI_C_mMMDnJUG__tE8Pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "450382123347-j22qn2jrr9rdq6ma4dti1p1osilqctiu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

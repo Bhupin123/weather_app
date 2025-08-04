@@ -1,0 +1,31 @@
+<variant
+    name="release"
+    package="es.antonborri.home_widget"
+    minSdkVersion="16"
+    targetSdkVersion="16"
+    mergedManifest="C:\Users\bhupi\skysense\build\home_widget\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml"
+    manifestMergeReport="C:\Users\bhupi\skysense\build\home_widget\outputs\logs\manifest-merger-release-report.txt"
+    proguardFiles="C:\Users\bhupi\skysense\build\home_widget\intermediates\default_proguard_files\global\proguard-android.txt-8.11.0"
+    partialResultsDir="C:\Users\bhupi\skysense\build\home_widget\intermediates\lint_partial_results\release\lintAnalyzeRelease\out">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\main\kotlin;src\release\java;src\release\kotlin"
+        resDirectories="src\main\res;src\release\res"
+        assetsDirectories="src\main\assets;src\release\assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="C:\Users\bhupi\skysense\build\home_widget\intermediates\javac\release\compileReleaseJavaWithJavac\classes;C:\Users\bhupi\skysense\build\home_widget\tmp\kotlin-classes\release;C:\Users\bhupi\skysense\build\home_widget\intermediates\compile_r_class_jar\release\generateReleaseRFile\R.jar"
+      type="MAIN"
+      applicationId="es.antonborri.home_widget"
+      generatedSourceFolders="C:\Users\bhupi\skysense\build\home_widget\generated\ap_generated_sources\release\out;C:\Users\bhupi\skysense\build\home_widget\generated\source\buildConfig\release"
+      generatedResourceFolders="C:\Users\bhupi\skysense\build\home_widget\generated\res\resValues\release"
+      desugaredMethodsFiles="C:\Users\bhupi\.gradle\caches\8.13\transforms\95d574a3ff96d94aefdffdde1455edd3\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

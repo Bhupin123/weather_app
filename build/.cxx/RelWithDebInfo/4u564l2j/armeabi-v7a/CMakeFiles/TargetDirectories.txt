@@ -1,0 +1,2 @@
+C:/Users/bhupi/skysense/build/.cxx/RelWithDebInfo/4u564l2j/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/bhupi/skysense/build/.cxx/RelWithDebInfo/4u564l2j/armeabi-v7a/CMakeFiles/rebuild_cache.dir
